@@ -1,7 +1,7 @@
 // Edita aquí tus 24 actividades (día 1 al día 24)
 const actividades = [
   { dia: 1, titulo: "BIENVENIDA A NUESTRO DICIEMBRE", 
-      descripcion: "Hola mi amorrr, este es nuestro calendario de adviento. Cada dia del mes hasta navidad se vienen cosas bonitas. ¡Prepárate para 24 días de sorpresas! \n\n Como primer dia, te prepare una carta para ti, para que sepas lo mucho que te amo y lo feliz que me hace tenerte en mi vida. ¡Espero que te guste!", 
+      descripcion: "Hola mi amorrr, este es nuestro calendario de adviento. Cada dia del mes hasta navidad se vienen cosas bonitas. ¡Prepárate para 24 días de sorpresas! \n\n En esta oportunidad se me ocurrio que hagamos cosas diferentes y sobre todo, que la pasemos muy bien. Cada dia te presentare una actividad nueva que solo podra ser revisada el dia que toque, otro dia no se activa. La mayoria son actividades en pareja que tambien, por si toca, podemos acomodarlas para hacerlas cuando tengamos mas tiempito, o cuando haya algun evento, o cuando simplemente no nos sintamos de muchas ganas.\n\n Sin muchas vueltas, aqui esta el detalle del primer dia! Te prepare una carta para ti. ¡Espero que te guste!", 
       imagen: "nosotroscongorritos.png"},
   { dia: 2, titulo: "¿Cuanto nos conocemos?", 
       descripcion: "En esta ocasión, vamos a jugar un juego para descubrir cuánto realmente sabemos el uno del otro. Consiste en una ronda de 10 preguntas. El que pierda le debera una penitencia a la otra persona que puede ser cobrada en ese momento o cuando el ganador lo disponga.",
