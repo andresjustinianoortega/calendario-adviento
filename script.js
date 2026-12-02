@@ -5,7 +5,7 @@ const actividades = [
       imagen: "nosotroscongorritos.png"},
   { dia: 2, titulo: "¿Cuanto nos conocemos?", 
       descripcion: "En esta ocasión, vamos a jugar un juego para descubrir cuánto realmente sabemos el uno del otro. Consiste en una ronda de 10 preguntas. El que pierda le debera una penitencia a la otra persona que puede ser cobrada en ese momento o cuando el ganador lo disponga.",
-      imagen: "signos.png", enlace: "", textoEnlace: "Ver enlace" },
+      imagen: "cuestionario.png", enlace: "", textoEnlace: "Ver enlace" },
   { dia: 3, titulo: "Armemos nuestro arbolito", 
     descripcion: "En el dia de hoy, te invito a que armemos nuestro arbolito de navidad juntos. ¡Será un momento muy especial y divertido! \n\n Para esta ocasion tenemos las opciones de realizarlo el dia de hoy o programarlo para cuando tengamos mas tiempo.", 
     imagen: "arbolito.webp", enlace: "", textoEnlace: "Ver enlace" },
